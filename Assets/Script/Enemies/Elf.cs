@@ -10,8 +10,8 @@ public class Elf : Enemy
 
         if (elfConfig != null)
         {
-            Accuracy   = elfConfig.accuracy;
-            MagicPower = elfConfig.magicPower;
+            Accuracy   = elfConfig.Accuracy;
+            MagicPower = elfConfig.MagicPower;
         }
     }
 }

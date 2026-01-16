@@ -1,11 +1,16 @@
+using System;
 using UnityEngine;
 
 
-[System.Serializable]
+[Serializable]
 public class EnemyConfig
 {
     [Header("Base Stats")]
-    public int health = 100;
-    public int   damage = 20;
-    public float speed  = 3f;
+    private int _health = 100;
+    private int   _damage = 20;
+    private float _speed  = 3f;
+
+    public int Health => _health;
+    public int Damage => _damage;
+    public float Speed  => _speed;
 }

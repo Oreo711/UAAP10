@@ -10,8 +10,8 @@ public class Dragon : Enemy
 
         if (dragonConfig != null)
         {
-            FireRange  = dragonConfig.fireRange;
-            FireDamage = dragonConfig.fireDamage;
+            FireRange  = dragonConfig.FireRange;
+            FireDamage = dragonConfig.FireDamage;
         }
     }
 }

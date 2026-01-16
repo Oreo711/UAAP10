@@ -11,8 +11,8 @@ public class Ork : Enemy
 
         if (orkConfig != null)
         {
-            RageDamageBonus = orkConfig.rageDamageBonus;
-            Stamina         = orkConfig.stamina;
+            RageDamageBonus = orkConfig.RageDamageBonus;
+            Stamina         = orkConfig.Stamina;
         }
     }
 }

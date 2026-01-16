@@ -5,6 +5,9 @@ using UnityEngine;
 public class ElfConfig : EnemyConfig
 {
 	[Header("Elf Specific")]
-	public float accuracy = 0.95f;
-	public int magicPower = 30;
+	private float _accuracy = 0.95f;
+	private int _magicPower = 30;
+
+	public float Accuracy   => _accuracy;
+	public int   MagicPower => _magicPower;
 }

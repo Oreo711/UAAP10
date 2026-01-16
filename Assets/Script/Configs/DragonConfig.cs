@@ -1,10 +1,14 @@
+using System;
 using UnityEngine;
 
 
-[System.Serializable]
+[Serializable]
 public class DragonConfig : EnemyConfig
 {
     [Header("Dragon Specific")]
-    public float fireRange = 10f;
-    public int fireDamage = 50;
+    private float _fireRange = 10f;
+    private int _fireDamage = 50;
+
+    public float FireRange  => _fireRange;
+    public int   FireDamage => _fireDamage;
 }

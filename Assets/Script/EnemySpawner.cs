@@ -1,31 +1,35 @@
+using System;
 using UnityEngine;
 using UnityEngine.Serialization;
 
 
 public class EnemySpawner : MonoBehaviour
 {
-	[SerializeField] private GameObject _orkPrefab;
-	[SerializeField] private GameObject _elfPrefab;
-	[SerializeField] private GameObject _dragonPrefab;
+	[SerializeField] private Ork _orkPrefab;
+	[SerializeField] private Elf _elfPrefab;
+	[SerializeField] private Dragon _dragonPrefab;
 
-	public Enemy SpawnOrk(OrkConfig config, Vector3 position)
+	public Enemy Spawn (EnemyConfig config, Vector3 position)
 	{
-		Ork ork = Instantiate(_orkPrefab, position, Quaternion.identity).GetComponent<Ork>();
-		ork.Initialize(config);
-		return ork;
-	}
-
-	public Enemy SpawnElf(ElfConfig config, Vector3 position)
-	{
-		Elf elf = Instantiate(_elfPrefab, position, Quaternion.identity).GetComponent<Elf>();
-		elf.Initialize(config);
-		return elf;
-	}
-
-	public Enemy SpawnDragon(DragonConfig config, Vector3 position)
-	{
-		Dragon dragon = Instantiate(_dragonPrefab, position, Quaternion.identity).GetComponent<Dragon>();
-		dragon.Initialize(config);
-		return dragon;
+		switch (config)
+		{
+			case OrkConfig:
+				Ork ork = Instantiate(_orkPrefab, position, Quaternion.identity);
+				ork.Initialize(config);
+				Debug.Log($"Spawner Ork. Health: {config.Health.ToString()}, Damage: {config.Damage.ToString()}, Speed: {config.Speed.ToString()}");
+				return ork;
+			case ElfConfig:
+				Elf elf = Instantiate(_elfPrefab, position, Quaternion.identity);
+				elf.Initialize(config);
+				Debug.Log($"Spawner Elf. Health: {config.Health.ToString()}, Damage: {config.Damage.ToString()}, Speed: {config.Speed.ToString()}");
+				return elf;
+			case DragonConfig:
+				Dragon dragon = Instantiate(_dragonPrefab, position, Quaternion.identity);
+				dragon.Initialize(config);
+				Debug.Log($"Spawner Elf. Health: {config.Health.ToString()}, Damage: {config.Damage.ToString()}, Speed: {config.Speed.ToString()}");
+				return dragon;
+			default:
+				throw new ArgumentException("Invalid Config");
+		}
 	}
 }

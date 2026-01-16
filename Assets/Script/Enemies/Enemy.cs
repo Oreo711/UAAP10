@@ -12,8 +12,8 @@ public class Enemy : MonoBehaviour
     public virtual void Initialize(EnemyConfig config)
     {
         this.config = config;
-        Health      = config.health;
-        Damage      = config.damage;
-        Speed       = config.speed;
+        Health      = config.Health;
+        Damage      = config.Damage;
+        Speed       = config.Speed;
     }
 }

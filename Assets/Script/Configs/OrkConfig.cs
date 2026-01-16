@@ -1,9 +1,13 @@
+using System;
 using UnityEngine;
 
-[System.Serializable]
+[Serializable]
 public class OrkConfig : EnemyConfig
 {
     [Header("Ork Specific")]
-    public int rageDamageBonus = 10;
-    public float stamina = 50f;
+    private int _rageDamageBonus = 10;
+    private float _stamina = 50f;
+
+    public int   RageDamageBonus => _rageDamageBonus;
+    public float Stamina         => _stamina;
 }

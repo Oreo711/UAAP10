@@ -462,54 +462,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyExample
   _spawner: {fileID: 1540214961}
-  _orkConfigs:
-  - health: 100
-    damage: 10
-    speed: 2
-    rageDamageBonus: 5
-    stamina: 15
-  - health: 150
-    damage: 20
-    speed: 1
-    rageDamageBonus: 5
-    stamina: 5
-  - health: 75
-    damage: 5
-    speed: 4
-    rageDamageBonus: 2
-    stamina: 30
-  _elfConfigs:
-  - health: 50
-    damage: 10
-    speed: 5
-    accuracy: 7
-    magicPower: 5
-  - health: 70
-    damage: 12
-    speed: 4
-    accuracy: 6
-    magicPower: 8
-  - health: 40
-    damage: 8
-    speed: 7
-    accuracy: 8
-    magicPower: 6
-  _dragonConfigs:
-  - health: 180
-    damage: 18
-    speed: 5
-    fireRange: 4
-    fireDamage: 3
-  - health: 150
-    damage: 15
-    speed: 8
-    fireRange: 3
-    fireDamage: 2
-  - health: 250
-    damage: 25
-    speed: 2
-    fireRange: 6
-    fireDamage: 5
+  _orkConfigs: []
+  _elfConfigs: []
+  _dragonConfigs: []
 --- !u!4 &1451650608
 Transform:
   m_ObjectHideFlags: 0
@@ -554,9 +509,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 77e5975d42040cd4d878404680bf1bb9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
-  _orkPrefab: {fileID: 1960514270773314806, guid: 584e1320ef363e24b9ff5e931cc6e9cf, type: 3}
-  _elfPrefab: {fileID: 8343440213764517245, guid: 14c4edbc63beebf468fb010293df0d1e, type: 3}
-  _dragonPrefab: {fileID: 6690089763474834161, guid: 396b0e3fe423f7f4a8b842126cd2575e, type: 3}
+  _orkPrefab: {fileID: 2188999135521540066, guid: 584e1320ef363e24b9ff5e931cc6e9cf, type: 3}
+  _elfPrefab: {fileID: 460835492975080128, guid: 14c4edbc63beebf468fb010293df0d1e, type: 3}
+  _dragonPrefab: {fileID: 4990642790301854019, guid: 396b0e3fe423f7f4a8b842126cd2575e, type: 3}
 --- !u!4 &1540214962
 Transform:
   m_ObjectHideFlags: 0
